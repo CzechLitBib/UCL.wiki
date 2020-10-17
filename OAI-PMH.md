@@ -1,9 +1,14 @@
 
-OAI server:
+Server:
 
 https://aleph.lib.cas.cz/OAI
 
+Identifikator:
+
+'oai:aleph22.lib.cas.cz:KNA01-SYS'
+
 Zakladni kod:
+
 <pre>
 from oaipmh.client import Client
 from oaipmh.metadata import MetadataRegistry
