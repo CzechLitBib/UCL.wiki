@@ -7,5 +7,5 @@ def validate(record):
 	IDENT = record['001'].value()
 	....
 
-marcxml.map_xml(validate, DATA)
+marcxml.map_xml(validate, 'data.xml')
 </pre>
