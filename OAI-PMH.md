@@ -3,9 +3,9 @@ Server:
 
 https://aleph.lib.cas.cz/OAI
 
-Identifikator:
+Identifikator zaznamu:
 
-'oai:aleph22.lib.cas.cz:KNA01-SYS'
+**oai:aleph22.lib.cas.cz:KNA01-SYS**
 
 Zakladni kod:
 
@@ -24,8 +24,12 @@ registry = MetadataRegistry()
 registry.registerReader('marc21', MarcXML)
 
 header, record, about = oai.getRecord(metadataPrefix='marc21', identifier=args.ident)
+
 records = oai.listRecords(metadataPrefix='marc21', set=args.set, from_=args.from_date, until=args.until_date)
+
 records = oai.listIdentifiers(metadataPrefix='marc21', set=args.set, from_=args.from_date, until=args.until_date)
+
 records = oai.listSets()
+
 records = oai.listMetadataFormats()
 </pre>
