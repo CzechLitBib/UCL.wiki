@@ -5,10 +5,10 @@ URL:
 https://aleph22.lib.cas.cz/F/?func=direct&doc_number=SYS&local_base=AV
 
 Specialni pole:
-
+<pre>
 CAT = KAT
 FMT = 990
-
+</pre>
 Sekvencni Aleph:
 <pre>
 001379215 LDR   L ^^^^^naa^a22^^^^^4a^4500
