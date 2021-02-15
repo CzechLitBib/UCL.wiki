@@ -20,4 +20,8 @@ Sekvencni Aleph:
 001379215 035   L $$a(ISIS-B70-MFN)334
 001379215 035   L $$a(ISIS-B70-ID)790334
 001379215 040   L $$aABB060$$bcze
+001379215 080   L $$a885.0-93$$2MRF-sel
+001379215 1001  L $$aSirovátka, Oldřich,$$d1925-1992$$7jk01111353$$4aut
+001379215 24510 L $$aO hanáckých pohádkách /$$cOldřich Sirovátka, Marta Šrámková.
+001379215 5202  L $$aDoslov.
 </pre>
