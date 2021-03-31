@@ -1,4 +1,8 @@
 
+URL:
+
+https://aleph.lib.cas.cz/OAI?verb=GetRecord&identifier=oai:aleph22.lib.cas.cz:KNA01-123456789&metadataPrefix=marcxml
+
 Server:
 
 https://aleph.lib.cas.cz/OAI
