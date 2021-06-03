@@ -8,6 +8,7 @@ Specialni pole:
 <pre>
 CAT = KAT
 FMT = 990
+LKR = 994
 </pre>
 Sekvencni Aleph:
 <pre>
