@@ -26,3 +26,19 @@ Sekvencni Aleph:
 001379215 24510 L $$aO hanáckých pohádkách /$$cOldřich Sirovátka, Marta Šrámková.
 001379215 5202  L $$aDoslov.
 </pre>
+Python:
+<pre>
+with open('file.aleph', 'a') as aleph:
+   # LEADER
+   aleph.write(ident + ' LDR   L ' + record.leader.replace(' ', '^') + '\n')
+   for F in record:
+      if hasattr(F, 'indicators'):
+      # REGULAR FIELD
+          SUB=''
+          for i in range(0, len(F.subfields)/2):
+             SUB+='$$' + F.subfields[i*2] + F.subfields[i*2+1]
+          aleph.write(ident + ' ' + F.tag + F.indicator1 + F.indicator2 + ' L ' + SUB + '\n')
+      else:
+      # SYSTEM FIELD
+          aleph.write(ident + ' ' + F.tag + '   L ' + F.value().replace(' ','^') + '\n')
+</pre>
