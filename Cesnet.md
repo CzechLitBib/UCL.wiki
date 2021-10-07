@@ -1,8 +1,10 @@
-
-https://pki.cesnet.cz/cs/ch-tcs-ssl-ca-3-crt-crl.html
-
 <pre>
 cd /usr/local/share/ca-certificates
-wget -O TERENA_SSL_CA_3.crt https://pki.cesnet.cz/certs/TERENA_SSL_CA_3.pem
+wget https://pki.cesnet.cz/certs/TERENA_SSL_CA_3.crt
 update-ca-certificates
+
+cd /usr/local/share/ca-certificates
+wget https://pki.cesnet.cz/certs/USERTrust_RSA_Certification_Authority.crt
+update-ca-certificates
+
 </pre>
