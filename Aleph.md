@@ -35,7 +35,7 @@ with open('file.aleph', 'a') as aleph:
       if hasattr(F, 'indicators'):
       # REGULAR FIELD
           SUB=''
-          for i in range(0, int(len(F.subfields))/2):
+          for i in range(0, int(len(F.subfields)/2)):
              SUB+='$$' + F.subfields[i*2] + F.subfields[i*2+1]
           aleph.write(ident + ' ' + F.tag + F.indicator1 + F.indicator2 + ' L ' + SUB + '\n')
       else:
