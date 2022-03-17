@@ -9,7 +9,7 @@ https://aleph.lib.cas.cz/OAI
 
 Identifikator zaznamu:
 
-oai:aleph22.lib.cas.cz:KNA01-123456789
+oai:aleph.lib.cas.cz:KNA01-123456789
 
 Zakladni kod:
 
