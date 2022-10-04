@@ -3,6 +3,7 @@ fix_route:
 #!/bin/bash
 ip route del 0.0.0.0/1
 ip route del 128.0.0.0/1
+ip route add xxx.xxx.164.0/24 dev tun0
 </pre>
 client.ovpn:
 <pre>
