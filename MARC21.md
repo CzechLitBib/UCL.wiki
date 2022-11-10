@@ -13,5 +13,6 @@ WRITE
 <pre>from pymarc import MARCWriter`
 
 writer = MARCWriter(open('file.mrc','wb'))
+record.force_utf8 = True
 writer.write(record)
 writer.close()</pre>
